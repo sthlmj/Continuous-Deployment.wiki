@@ -5,6 +5,9 @@
 Go to container on: 
 `http://localhost:9095/`
 
+### Run docker on a specific port
+`docker run -p host-port:container-port`
+
 ### List all container
 `docker ps`
 
