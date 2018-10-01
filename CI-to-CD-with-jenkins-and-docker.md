@@ -4,3 +4,9 @@
 
 Go to container on: 
 `http://localhost:9095/`
+
+### List all container
+`docker ps`
+
+### Inspect a container
+`docker inspect #containerID`
