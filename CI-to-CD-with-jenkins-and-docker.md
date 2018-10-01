@@ -10,3 +10,6 @@ Go to container on:
 
 ### Inspect a container
 `docker inspect #containerID`
+
+### Go inside a container 
+`docker exec -it #containerID /bin/bash`
